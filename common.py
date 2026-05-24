@@ -43,6 +43,9 @@ class DuplexFIFO:
         self.reader = os.fdopen(fd, "r", encoding="utf-8", buffering=1)
         self.writer = os.fdopen(os.dup(fd), "w", encoding="utf-8", buffering=1)
 
+    def read(self, n: int = -1) -> str:
+        return self.reader.read(n)
+
     def readline(self) -> str:
         return self.reader.readline()
 
