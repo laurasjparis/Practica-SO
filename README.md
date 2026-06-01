@@ -2,6 +2,10 @@
 
 Implementacion en Python 3 de un sistema ejecutor de lotes usando procesos separados y comunicacion por tuberias nombradas FIFO.
 
+## Participante
+
+Laura Sofia Jimenez Paris
+
 ## Componentes
 
 | Archivo | Funcion |
